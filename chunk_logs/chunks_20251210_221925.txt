@@ -1,0 +1,554 @@
+Query: nice nice but some of the companies offer pricing less than this, why should i buy from Passu?
+Session ID: 7272d278-00f8-40d6-8a13-c36c88d33d3d
+Timestamp: 2025-12-10T22:19:25.226378
+Number of chunks retrieved: 5
+================================================================================
+
+Chunk 1:
+  ID: 21
+  Source: PASSU Final document.pdf
+  Similarity Score: 0.5075
+  Content:
+additional
+ 
+printing
+ 
+&
+ 
+design
+ 
+charges. 11. CUSTOMER
+ 
+SEGMENTS
+ 
+Passu
+ 
+Waters
+ 
+serves
+ 
+a
+ 
+diverse
+ 
+set
+ 
+of
+ 
+customers:
+ 
+Household
+ 
+Consumers
+ 
+For
+ 
+everyday
+ 
+drinking,
+ 
+cooking,
+ 
+and
+ 
+family
+ 
+needs. Restaurants
+ 
+&
+ 
+Cafés
+ 
+Currently
+ 
+supplying:
+ 
+●
+ 
+OZ
+ 
+&
+ 
+Grill
+ 
+Steakhouse
+ 
+
+ 
+●
+ 
+Timmy’s
+ 
+●
+ 
+Juice
+ 
+Land
+ 
+●
+ 
+And
+ 
+other
+ 
+premium
+ 
+eateries
+ 
+Wedding
+ 
+Planners
+ 
+&
+ 
+Event
+ 
+Organizers
+ 
+For
+ 
+personalized
+ 
+event
+ 
+bottles
+ 
+and
+ 
+bulk
+ 
+supply.
+--------------------------------------------------------------------------------
+
+Chunk 2:
+  ID: 7
+  Source: PASSU Final document.pdf
+  Similarity Score: 0.4791
+  Content:
+,
+ 
+and
+ 
+a
+ 
+modern
+ 
+premium
+ 
+brand
+ 
+identity. 3. BRAND
+ 
+STORY
+ 
+&
+ 
+BACKGROUND
+ 
+The
+ 
+inspiration
+ 
+for
+ 
+Passu
+ 
+Waters
+ 
+comes
+ 
+from
+ 
+the
+ 
+breathtaking
+ 
+mountain
+ 
+ranges
+ 
+of
+ 
+Passu
+ 
+in
+ 
+Hunza
+ 
+—
+ 
+a
+ 
+region
+ 
+known
+ 
+for
+ 
+pristine
+ 
+landscapes
+ 
+and
+ 
+pure
+ 
+natural
+ 
+waterways. During
+ 
+the
+ 
+early
+ 
+development
+ 
+phase,
+ 
+the
+ 
+founders
+ 
+noticed
+ 
+a
+ 
+recurring
+ 
+issue:
+ 
+many
+ 
+companies
+ 
+in
+ 
+Pakistan
+ 
+were
+ 
+selling
+ 
+bad-quality
+ 
+water
+ 
+without
+ 
+accountability.
+--------------------------------------------------------------------------------
+
+Chunk 3:
+  ID: 3
+  Source: PASSU Final document.pdf
+  Similarity Score: 0.4489
+  Content:
+ns
+ 
+21. Appendix
+ 
+(Logo
+ 
+Description)
+ 
+
+ 
+ 
+1. INTRODUCTION
+ 
+Passu
+ 
+Waters
+ 
+is
+ 
+a
+ 
+premium
+ 
+water
+ 
+brand
+ 
+founded
+ 
+in
+ 
+2025,
+ 
+inspired
+ 
+by
+ 
+the
+ 
+iconic
+ 
+mountains
+ 
+of
+ 
+Hunza’s
+ 
+Passu
+ 
+region. The
+ 
+brand
+ 
+was
+ 
+created
+ 
+to
+ 
+solve
+ 
+a
+ 
+serious
+ 
+problem
+ 
+in
+ 
+the
+ 
+bottled
+ 
+water
+ 
+market:
+ 
+the
+ 
+increasing
+ 
+number
+ 
+of
+ 
+businesses
+ 
+supplying
+ 
+unsafe,
+ 
+contaminated,
+ 
+or
+ 
+low-quality
+ 
+drinking
+ 
+water.
+--------------------------------------------------------------------------------
+
+Chunk 4:
+  ID: 1
+  Source: PASSU Final document.pdf
+  Similarity Score: 0.4480
+  Content:
+PASSU
+ 
+WATERS
+ 
+—
+ 
+OFFICIAL
+ 
+BRAND
+ 
+DOCUMENT
+ 
+(2025)
+ 
+Sip. Smile. Repeat. Founded:
+ 
+2025
+ 
+Location:
+ 
+Adyala
+ 
+Road,
+ 
+Rawalpindi,
+ 
+Pakistan
+ 
+ 
+TABLE
+ 
+OF
+ 
+CONTENTS
+ 
+1. Introduction
+ 
+2. Brand
+ 
+Identity
+ 
+3. Brand
+ 
+Story
+ 
+&
+ 
+Background
+ 
+4. Mission,
+ 
+Vision
+ 
+&
+ 
+Values
+ 
+5. Product
+ 
+Line
+ 
+6. Filtration
+ 
+&
+ 
+Quality
+ 
+Process
+ 
+7. Plant
+ 
+&
+ 
+Production
+ 
+Details
+ 
+8. Certifications
+ 
+9. Delivery
+ 
+&
+ 
+Logistics
+ 
+10. Pricing
+ 
+Structure
+ 
+11. Customer
+ 
+Segments
+ 
+12.
+--------------------------------------------------------------------------------
+
+Chunk 5:
+  ID: 32
+  Source: PASSU Final document.pdf
+  Similarity Score: 0.4418
+  Content:
+1. What
+ 
+is
+ 
+the
+ 
+source
+ 
+of
+ 
+Passu
+ 
+Waters? We
+ 
+use
+ 
+high-quality
+ 
+RO
+ 
+purification
+ 
+inspired
+ 
+by
+ 
+the
+ 
+purity
+ 
+of
+ 
+Passu
+ 
+mountain
+ 
+waters. 2. Do
+ 
+you
+ 
+offer
+ 
+delivery? Yes
+ 
+—
+ 
+delivery
+ 
+is
+ 
+free
+ 
+across
+ 
+Rawalpindi,
+ 
+Islamabad,
+ 
+and
+ 
+Kashmir. 3. Can
+ 
+I
+ 
+order
+ 
+custom-branded
+ 
+bottles? Yes
+ 
+—
+ 
+we
+ 
+offer
+ 
+custom
+ 
+stickers
+ 
+and
+ 
+labels
+ 
+for
+ 
+events,
+ 
+weddings,
+ 
+and
+ 
+businesses. 4. Do
+ 
+you
+ 
+supply
+ 
+restaurants?
+--------------------------------------------------------------------------------
+

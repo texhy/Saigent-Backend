@@ -1,0 +1,88 @@
+Query: yeah that would be amazing whats the next step here now?
+Session ID: e6b22e83-57b9-4ecb-821a-3af9da5f2a1f
+Timestamp: 2026-02-26T22:31:06.642255
+Number of chunks retrieved: 5
+================================================================================
+
+Chunk 1:
+  ID: 49
+  Source: hassan_resume.pdf
+  Similarity Score: 0.2388
+  Content:
+re-trained model for faster and lighter inference. Developed a microservices-based architecture using gRPC to enable efficient communication between
+components. Used Docker to containerize services for scalable deployment across environments. Built an intuitive Streamlit frontend to visualize and interact with the image generation process in real-time. Integrated Flux for reactive state management and UI responsiveness.
+--------------------------------------------------------------------------------
+
+Chunk 2:
+  ID: 39
+  Source: hassan_resume.pdf
+  Similarity Score: 0.2256
+  Content:
+NN architectures and transfer learning techniques. Engaged in data collection, preprocessing, and augmentation to improve model accuracy and robustness in
+medical and marketing AI applications. Gained hands-on experience with model deployment, cloud-based AI solutions, and API integrations for
+scalable AI-driven healthcare and automation solutions. Led AI-driven automation initiatives to streamline operations using Make.com, custom Python scripts, and
+machine learning pipelines.
+--------------------------------------------------------------------------------
+
+Chunk 3:
+  ID: 40
+  Source: hassan_resume.pdf
+  Similarity Score: 0.2067
+  Content:
+om Python scripts, and
+machine learning pipelines. Developed AI-powered chatbots and backend automation pipelines for managing social media scheduling and
+ad campaign optimization. Built automated data reporting systems that processed large-scale marketing datasets using Python and NLP,
+generating actionable insights.
+--------------------------------------------------------------------------------
+
+Chunk 4:
+  ID: 41
+  Source: hassan_resume.pdf
+  Similarity Score: 0.2030
+  Content:
+ng Python and NLP,
+generating actionable insights. Designed and deployed a Field Tracking System backend using Django, with REST APIs consumed by a
+Next.js frontend; handled Docker containerization for production-ready deployment and ensured secure,
+scalable integration. Integrated AI-based web scraping and data processing tools for competitor analysis and trend forecasting.
+--------------------------------------------------------------------------------
+
+Chunk 5:
+  ID: 45
+  Source: hassan_resume.pdf
+  Similarity Score: 0.1815
+  Content:
+th authorities, helping mitigate dengue outbreaks. Al Sadiq Islamic School
+Pre O LevelsBahria Town Schools and Colleges
+O/A Levels National University of Computer and Emerging Sciences
+Bachelors in Artificial Intelligence
+Python
+CSSC++
+HTMLC#
+DartFlutter
+Pytorch Js 
+DjangoOpenCV
+SQL
+APIs API Integration Artificial Intelligence AWS AWS Lambda Business Development App Development
+Automation Machine Learning Generative AI Tensorflow Natural Language Processing Database Development
+UI/UX Wordpress Neural NetworksIslamabad, Pakistan
+08/2022-08/2026
+Lahore, Pakistan
+08/2017-04/2022
+United Arab Emirates, Dubai
+08/2015-04/2017
+SkillsEducation
+Technical Languages
+Proficient
+ProficientProficient
+ProficientProficient
+AdvancedProficient
+ProficientAdvanced
+ProficientProficient
+AdvancedResearch Assistant
+Machine Learning Engineer at AIM Lab at FAST NUCESIslamabad, Pakistan
+05/2023-08/2023
+Research Assistant – Computer Vision & Deepfake Detection (Part-Time | FAST NUCES – AIM Lab)
+Conducted research at AIM Lab, FAST NUCES, focusing on deepfake detection using both traditional
+computer vision techniques and machine learning models.
+--------------------------------------------------------------------------------
+

@@ -1,0 +1,92 @@
+Query: Hello can i get more info
+Session ID: e6b22e83-57b9-4ecb-821a-3af9da5f2a1f
+Timestamp: 2026-02-27T01:17:55.554193
+Number of chunks retrieved: 5
+================================================================================
+
+Chunk 1:
+  ID: 45
+  Source: hassan_resume.pdf
+  Similarity Score: 0.1970
+  Content:
+th authorities, helping mitigate dengue outbreaks. Al Sadiq Islamic School
+Pre O LevelsBahria Town Schools and Colleges
+O/A Levels National University of Computer and Emerging Sciences
+Bachelors in Artificial Intelligence
+Python
+CSSC++
+HTMLC#
+DartFlutter
+Pytorch Js 
+DjangoOpenCV
+SQL
+APIs API Integration Artificial Intelligence AWS AWS Lambda Business Development App Development
+Automation Machine Learning Generative AI Tensorflow Natural Language Processing Database Development
+UI/UX Wordpress Neural NetworksIslamabad, Pakistan
+08/2022-08/2026
+Lahore, Pakistan
+08/2017-04/2022
+United Arab Emirates, Dubai
+08/2015-04/2017
+SkillsEducation
+Technical Languages
+Proficient
+ProficientProficient
+ProficientProficient
+AdvancedProficient
+ProficientAdvanced
+ProficientProficient
+AdvancedResearch Assistant
+Machine Learning Engineer at AIM Lab at FAST NUCESIslamabad, Pakistan
+05/2023-08/2023
+Research Assistant – Computer Vision & Deepfake Detection (Part-Time | FAST NUCES – AIM Lab)
+Conducted research at AIM Lab, FAST NUCES, focusing on deepfake detection using both traditional
+computer vision techniques and machine learning models.
+--------------------------------------------------------------------------------
+
+Chunk 2:
+  ID: 35
+  Source: hassan_resume.pdf
+  Similarity Score: 0.1779
+  Content:
+Muhammad Hassan
+Software Developer | Computer Vision | Machine Learning
++92 340 5437009 | m.hassan246810@gmail.com | Lahore, Pakistan
+Summary
+Aspiring AI Engineer with a strong foundation in machine learning, deep learning, and data science. Proficient in
+Python, TensorFlow, Pytorch, and NLP techniques, with hands-on experience in developing AI-driven solutions and
+software applications. Skilled in full-stack development, integrating AI models into web and mobile applications.
+--------------------------------------------------------------------------------
+
+Chunk 3:
+  ID: 49
+  Source: hassan_resume.pdf
+  Similarity Score: 0.1526
+  Content:
+re-trained model for faster and lighter inference. Developed a microservices-based architecture using gRPC to enable efficient communication between
+components. Used Docker to containerize services for scalable deployment across environments. Built an intuitive Streamlit frontend to visualize and interact with the image generation process in real-time. Integrated Flux for reactive state management and UI responsiveness.
+--------------------------------------------------------------------------------
+
+Chunk 4:
+  ID: 42
+  Source: hassan_resume.pdf
+  Similarity Score: 0.1408
+  Content:
+ols for competitor analysis and trend forecasting. Hands-on experience with WordPress, PHP, Node.js, and APIs for automation and backend development.Research Assistant 
+Research Assistant – Computer Vision & Mosquito ClassificationIslamabad, Pakistan
+01/2025-Ongoing
+Actively contributing to a mosquito classification research project focused on detecting and identifying
+       Aedes aegypti (Dengue-carrying mosquitoes) using computer vision and deep learning techniques.
+--------------------------------------------------------------------------------
+
+Chunk 5:
+  ID: 43
+  Source: hassan_resume.pdf
+  Similarity Score: 0.1236
+  Content:
+sing computer vision and deep learning techniques. Trained, tested, and evaluated various deep learning models, including Vision Transformers (ViTs) and CNN
+       architectures, to improve classification accuracy. Collected and annotated extensive datasets of mosquito images, ensuring high-quality labeled data for model
+       training. Conducted literature reviews on insect and mosquito classification, exploring novel techniques to enhance
+       detection accuracy.
+--------------------------------------------------------------------------------
+

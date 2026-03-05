@@ -1,0 +1,95 @@
+Query: good day
+Session ID: e6b22e83-57b9-4ecb-821a-3af9da5f2a1f
+Timestamp: 2026-02-26T22:02:24.435665
+Number of chunks retrieved: 5
+================================================================================
+
+Chunk 1:
+  ID: 35
+  Source: hassan_resume.pdf
+  Similarity Score: 0.1069
+  Content:
+Muhammad Hassan
+Software Developer | Computer Vision | Machine Learning
++92 340 5437009 | m.hassan246810@gmail.com | Lahore, Pakistan
+Summary
+Aspiring AI Engineer with a strong foundation in machine learning, deep learning, and data science. Proficient in
+Python, TensorFlow, Pytorch, and NLP techniques, with hands-on experience in developing AI-driven solutions and
+software applications. Skilled in full-stack development, integrating AI models into web and mobile applications.
+--------------------------------------------------------------------------------
+
+Chunk 2:
+  ID: 45
+  Source: hassan_resume.pdf
+  Similarity Score: 0.0999
+  Content:
+th authorities, helping mitigate dengue outbreaks. Al Sadiq Islamic School
+Pre O LevelsBahria Town Schools and Colleges
+O/A Levels National University of Computer and Emerging Sciences
+Bachelors in Artificial Intelligence
+Python
+CSSC++
+HTMLC#
+DartFlutter
+Pytorch Js 
+DjangoOpenCV
+SQL
+APIs API Integration Artificial Intelligence AWS AWS Lambda Business Development App Development
+Automation Machine Learning Generative AI Tensorflow Natural Language Processing Database Development
+UI/UX Wordpress Neural NetworksIslamabad, Pakistan
+08/2022-08/2026
+Lahore, Pakistan
+08/2017-04/2022
+United Arab Emirates, Dubai
+08/2015-04/2017
+SkillsEducation
+Technical Languages
+Proficient
+ProficientProficient
+ProficientProficient
+AdvancedProficient
+ProficientAdvanced
+ProficientProficient
+AdvancedResearch Assistant
+Machine Learning Engineer at AIM Lab at FAST NUCESIslamabad, Pakistan
+05/2023-08/2023
+Research Assistant – Computer Vision & Deepfake Detection (Part-Time | FAST NUCES – AIM Lab)
+Conducted research at AIM Lab, FAST NUCES, focusing on deepfake detection using both traditional
+computer vision techniques and machine learning models.
+--------------------------------------------------------------------------------
+
+Chunk 3:
+  ID: 37
+  Source: hassan_resume.pdf
+  Similarity Score: 0.0873
+  Content:
+nt, and production-level AI systems by graduation. Experience
+Nebunex Technologies
+AI Research & Development InternIslamabad, Pakistan
+07/2024-10/2024
+Pixl Media
+AI Automation Engineer | Digital Data Analyst | Backend DevelopmentRemote, Norway
+03/2021-OngoingWorked on fine-tuning Large Language Models (LLMs) and Stable Diffusion models, including FLUX,
+using Hugging Face to enhance performance for diverse AI applications.
+--------------------------------------------------------------------------------
+
+Chunk 4:
+  ID: 40
+  Source: hassan_resume.pdf
+  Similarity Score: 0.0830
+  Content:
+om Python scripts, and
+machine learning pipelines. Developed AI-powered chatbots and backend automation pipelines for managing social media scheduling and
+ad campaign optimization. Built automated data reporting systems that processed large-scale marketing datasets using Python and NLP,
+generating actionable insights.
+--------------------------------------------------------------------------------
+
+Chunk 5:
+  ID: 49
+  Source: hassan_resume.pdf
+  Similarity Score: 0.0640
+  Content:
+re-trained model for faster and lighter inference. Developed a microservices-based architecture using gRPC to enable efficient communication between
+components. Used Docker to containerize services for scalable deployment across environments. Built an intuitive Streamlit frontend to visualize and interact with the image generation process in real-time. Integrated Flux for reactive state management and UI responsiveness.
+--------------------------------------------------------------------------------
+

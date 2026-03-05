@@ -1,0 +1,66 @@
+Query: hey
+Session ID: e6b22e83-57b9-4ecb-821a-3af9da5f2a1f
+Timestamp: 2026-02-27T05:42:09.134318
+Number of chunks retrieved: 5
+================================================================================
+
+Chunk 1:
+  ID: 40
+  Source: hassan_resume.pdf
+  Similarity Score: 0.1642
+  Content:
+om Python scripts, and
+machine learning pipelines. Developed AI-powered chatbots and backend automation pipelines for managing social media scheduling and
+ad campaign optimization. Built automated data reporting systems that processed large-scale marketing datasets using Python and NLP,
+generating actionable insights.
+--------------------------------------------------------------------------------
+
+Chunk 2:
+  ID: 35
+  Source: hassan_resume.pdf
+  Similarity Score: 0.1114
+  Content:
+Muhammad Hassan
+Software Developer | Computer Vision | Machine Learning
++92 340 5437009 | m.hassan246810@gmail.com | Lahore, Pakistan
+Summary
+Aspiring AI Engineer with a strong foundation in machine learning, deep learning, and data science. Proficient in
+Python, TensorFlow, Pytorch, and NLP techniques, with hands-on experience in developing AI-driven solutions and
+software applications. Skilled in full-stack development, integrating AI models into web and mobile applications.
+--------------------------------------------------------------------------------
+
+Chunk 3:
+  ID: 36
+  Source: hassan_resume.pdf
+  Similarity Score: 0.1071
+  Content:
+rating AI models into web and mobile applications. Successfully led and contributed to AI-focused app development projects, including automation tools, AI-driven
+chatbots, and computer vision applications. Passionate about leveraging artificial intelligence to solve complex
+problems and drive innovation. Committed to continuous learning and growth, aiming to specialize in AI
+research, development, and production-level AI systems by graduation.
+--------------------------------------------------------------------------------
+
+Chunk 4:
+  ID: 49
+  Source: hassan_resume.pdf
+  Similarity Score: 0.0974
+  Content:
+re-trained model for faster and lighter inference. Developed a microservices-based architecture using gRPC to enable efficient communication between
+components. Used Docker to containerize services for scalable deployment across environments. Built an intuitive Streamlit frontend to visualize and interact with the image generation process in real-time. Integrated Flux for reactive state management and UI responsiveness.
+--------------------------------------------------------------------------------
+
+Chunk 5:
+  ID: 37
+  Source: hassan_resume.pdf
+  Similarity Score: 0.0942
+  Content:
+nt, and production-level AI systems by graduation. Experience
+Nebunex Technologies
+AI Research & Development InternIslamabad, Pakistan
+07/2024-10/2024
+Pixl Media
+AI Automation Engineer | Digital Data Analyst | Backend DevelopmentRemote, Norway
+03/2021-OngoingWorked on fine-tuning Large Language Models (LLMs) and Stable Diffusion models, including FLUX,
+using Hugging Face to enhance performance for diverse AI applications.
+--------------------------------------------------------------------------------
+

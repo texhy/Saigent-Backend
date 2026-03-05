@@ -1,0 +1,59 @@
+Query: Id like to order 3 bottles of water
+Session ID: e6b22e83-57b9-4ecb-821a-3af9da5f2a1f
+Timestamp: 2026-02-27T01:20:17.397820
+Number of chunks retrieved: 5
+================================================================================
+
+Chunk 1:
+  ID: 49
+  Source: hassan_resume.pdf
+  Similarity Score: 0.0879
+  Content:
+re-trained model for faster and lighter inference. Developed a microservices-based architecture using gRPC to enable efficient communication between
+components. Used Docker to containerize services for scalable deployment across environments. Built an intuitive Streamlit frontend to visualize and interact with the image generation process in real-time. Integrated Flux for reactive state management and UI responsiveness.
+--------------------------------------------------------------------------------
+
+Chunk 2:
+  ID: 39
+  Source: hassan_resume.pdf
+  Similarity Score: 0.0410
+  Content:
+NN architectures and transfer learning techniques. Engaged in data collection, preprocessing, and augmentation to improve model accuracy and robustness in
+medical and marketing AI applications. Gained hands-on experience with model deployment, cloud-based AI solutions, and API integrations for
+scalable AI-driven healthcare and automation solutions. Led AI-driven automation initiatives to streamline operations using Make.com, custom Python scripts, and
+machine learning pipelines.
+--------------------------------------------------------------------------------
+
+Chunk 3:
+  ID: 40
+  Source: hassan_resume.pdf
+  Similarity Score: 0.0383
+  Content:
+om Python scripts, and
+machine learning pipelines. Developed AI-powered chatbots and backend automation pipelines for managing social media scheduling and
+ad campaign optimization. Built automated data reporting systems that processed large-scale marketing datasets using Python and NLP,
+generating actionable insights.
+--------------------------------------------------------------------------------
+
+Chunk 4:
+  ID: 43
+  Source: hassan_resume.pdf
+  Similarity Score: 0.0321
+  Content:
+sing computer vision and deep learning techniques. Trained, tested, and evaluated various deep learning models, including Vision Transformers (ViTs) and CNN
+       architectures, to improve classification accuracy. Collected and annotated extensive datasets of mosquito images, ensuring high-quality labeled data for model
+       training. Conducted literature reviews on insect and mosquito classification, exploring novel techniques to enhance
+       detection accuracy.
+--------------------------------------------------------------------------------
+
+Chunk 5:
+  ID: 44
+  Source: hassan_resume.pdf
+  Similarity Score: 0.0290
+  Content:
+l techniques to enhance
+       detection accuracy. Experimented with model optimization techniques, fine-tuning hyperparameters to achieve better real-world
+       performance. Plans include developing a web application and integrating an AI-driven surveillance system using
+       street and home-installed cameras to detect mosquito-breeding hotspots. The project aims to provide real-time alerts to health authorities, helping mitigate dengue outbreaks.
+--------------------------------------------------------------------------------
+

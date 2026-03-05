@@ -1,0 +1,571 @@
+Query: can i have your number?
+Session ID: 7272d278-00f8-40d6-8a13-c36c88d33d3d
+Timestamp: 2025-12-10T22:06:12.293363
+Number of chunks retrieved: 5
+================================================================================
+
+Chunk 1:
+  ID: 31
+  Source: PASSU Final document.pdf
+  Similarity Score: 0.1315
+  Content:
+edules
+ 
+●
+ 
+Promote
+ 
+the
+ 
+brand
+ 
+story
+ 
+ 
+19. CUSTOMER
+ 
+SUPPORT
+ 
+GUIDELINES
+ 
+Response
+ 
+Style
+ 
+●
+ 
+Polite
+ 
+●
+ 
+Clear
+ 
+●
+ 
+Helpful
+ 
+●
+ 
+Respectful
+ 
+Rules
+ 
+1. Always
+ 
+confirm
+ 
+product
+ 
+size
+ 
+and
+ 
+quantity
+ 
+2. Verify
+ 
+location
+ 
+before
+ 
+confirming
+ 
+order
+ 
+3. Offer
+ 
+free
+ 
+delivery
+ 
+info
+ 
+4. Mention
+ 
+purity
+ 
+and
+ 
+testing
+ 
+process
+ 
+5. Use
+ 
+the
+ 
+brand
+ 
+tagline
+ 
+where
+ 
+suitable
+ 
+ 
+20. FREQUENTLY
+ 
+ASKED
+ 
+QUESTIONS
+ 
+
+ 
+1. What
+ 
+is
+ 
+the
+ 
+source
+ 
+of
+ 
+Passu
+ 
+Waters?
+--------------------------------------------------------------------------------
+
+Chunk 2:
+  ID: 32
+  Source: PASSU Final document.pdf
+  Similarity Score: 0.1305
+  Content:
+1. What
+ 
+is
+ 
+the
+ 
+source
+ 
+of
+ 
+Passu
+ 
+Waters? We
+ 
+use
+ 
+high-quality
+ 
+RO
+ 
+purification
+ 
+inspired
+ 
+by
+ 
+the
+ 
+purity
+ 
+of
+ 
+Passu
+ 
+mountain
+ 
+waters. 2. Do
+ 
+you
+ 
+offer
+ 
+delivery? Yes
+ 
+—
+ 
+delivery
+ 
+is
+ 
+free
+ 
+across
+ 
+Rawalpindi,
+ 
+Islamabad,
+ 
+and
+ 
+Kashmir. 3. Can
+ 
+I
+ 
+order
+ 
+custom-branded
+ 
+bottles? Yes
+ 
+—
+ 
+we
+ 
+offer
+ 
+custom
+ 
+stickers
+ 
+and
+ 
+labels
+ 
+for
+ 
+events,
+ 
+weddings,
+ 
+and
+ 
+businesses. 4. Do
+ 
+you
+ 
+supply
+ 
+restaurants?
+--------------------------------------------------------------------------------
+
+Chunk 3:
+  ID: 21
+  Source: PASSU Final document.pdf
+  Similarity Score: 0.1140
+  Content:
+additional
+ 
+printing
+ 
+&
+ 
+design
+ 
+charges. 11. CUSTOMER
+ 
+SEGMENTS
+ 
+Passu
+ 
+Waters
+ 
+serves
+ 
+a
+ 
+diverse
+ 
+set
+ 
+of
+ 
+customers:
+ 
+Household
+ 
+Consumers
+ 
+For
+ 
+everyday
+ 
+drinking,
+ 
+cooking,
+ 
+and
+ 
+family
+ 
+needs. Restaurants
+ 
+&
+ 
+Cafés
+ 
+Currently
+ 
+supplying:
+ 
+●
+ 
+OZ
+ 
+&
+ 
+Grill
+ 
+Steakhouse
+ 
+
+ 
+●
+ 
+Timmy’s
+ 
+●
+ 
+Juice
+ 
+Land
+ 
+●
+ 
+And
+ 
+other
+ 
+premium
+ 
+eateries
+ 
+Wedding
+ 
+Planners
+ 
+&
+ 
+Event
+ 
+Organizers
+ 
+For
+ 
+personalized
+ 
+event
+ 
+bottles
+ 
+and
+ 
+bulk
+ 
+supply.
+--------------------------------------------------------------------------------
+
+Chunk 4:
+  ID: 1
+  Source: PASSU Final document.pdf
+  Similarity Score: 0.1119
+  Content:
+PASSU
+ 
+WATERS
+ 
+—
+ 
+OFFICIAL
+ 
+BRAND
+ 
+DOCUMENT
+ 
+(2025)
+ 
+Sip. Smile. Repeat. Founded:
+ 
+2025
+ 
+Location:
+ 
+Adyala
+ 
+Road,
+ 
+Rawalpindi,
+ 
+Pakistan
+ 
+ 
+TABLE
+ 
+OF
+ 
+CONTENTS
+ 
+1. Introduction
+ 
+2. Brand
+ 
+Identity
+ 
+3. Brand
+ 
+Story
+ 
+&
+ 
+Background
+ 
+4. Mission,
+ 
+Vision
+ 
+&
+ 
+Values
+ 
+5. Product
+ 
+Line
+ 
+6. Filtration
+ 
+&
+ 
+Quality
+ 
+Process
+ 
+7. Plant
+ 
+&
+ 
+Production
+ 
+Details
+ 
+8. Certifications
+ 
+9. Delivery
+ 
+&
+ 
+Logistics
+ 
+10. Pricing
+ 
+Structure
+ 
+11. Customer
+ 
+Segments
+ 
+12.
+--------------------------------------------------------------------------------
+
+Chunk 5:
+  ID: 34
+  Source: PASSU Final document.pdf
+  Similarity Score: 0.1037
+  Content:
+al
+ 
+Water
+ 
+Lab
+ 
+Test,
+ 
+SABIK
+ 
+compliance. 21. LOGO
+ 
+DESCRIPTION
+ 
+(APPENDIX)
+ 
+Your
+ 
+uploaded
+ 
+logo
+ 
+features:
+ 
+●
+ 
+White
+ 
+mountain
+ 
+peaks
+ 
+representing
+ 
+Passu
+ 
+Cones
+ 
+of
+ 
+Hunza
+ 
+●
+ 
+A
+ 
+flowing
+ 
+water
+ 
+line
+ 
+symbolizing
+ 
+purity
+ 
+●
+ 
+Circular
+ 
+frame
+ 
+with
+ 
+the
+ 
+text
+ 
+PASSU
+ 
+WATERS
+ 
+●
+ 
+Bottom
+ 
+text
+ 
+SIP
+ 
+SMILE
+ 
+REPEAT
+ 
+●
+ 
+Simple,
+ 
+minimalistic,
+ 
+premium
+ 
+black-and-white
+ 
+design
+ 
+
+ 
+●
+ 
+Reflects
+ 
+elegance,
+ 
+trust,
+ 
+purity,
+ 
+and
+ 
+mountain
+ 
+freshness
+--------------------------------------------------------------------------------
+

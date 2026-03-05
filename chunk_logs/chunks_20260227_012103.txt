@@ -1,0 +1,65 @@
+Query: what is the pricing of the bottle?
+Session ID: e6b22e83-57b9-4ecb-821a-3af9da5f2a1f
+Timestamp: 2026-02-27T01:21:03.869793
+Number of chunks retrieved: 5
+================================================================================
+
+Chunk 1:
+  ID: 42
+  Source: hassan_resume.pdf
+  Similarity Score: 0.0945
+  Content:
+ols for competitor analysis and trend forecasting. Hands-on experience with WordPress, PHP, Node.js, and APIs for automation and backend development.Research Assistant 
+Research Assistant – Computer Vision & Mosquito ClassificationIslamabad, Pakistan
+01/2025-Ongoing
+Actively contributing to a mosquito classification research project focused on detecting and identifying
+       Aedes aegypti (Dengue-carrying mosquitoes) using computer vision and deep learning techniques.
+--------------------------------------------------------------------------------
+
+Chunk 2:
+  ID: 35
+  Source: hassan_resume.pdf
+  Similarity Score: 0.0605
+  Content:
+Muhammad Hassan
+Software Developer | Computer Vision | Machine Learning
++92 340 5437009 | m.hassan246810@gmail.com | Lahore, Pakistan
+Summary
+Aspiring AI Engineer with a strong foundation in machine learning, deep learning, and data science. Proficient in
+Python, TensorFlow, Pytorch, and NLP techniques, with hands-on experience in developing AI-driven solutions and
+software applications. Skilled in full-stack development, integrating AI models into web and mobile applications.
+--------------------------------------------------------------------------------
+
+Chunk 3:
+  ID: 44
+  Source: hassan_resume.pdf
+  Similarity Score: 0.0362
+  Content:
+l techniques to enhance
+       detection accuracy. Experimented with model optimization techniques, fine-tuning hyperparameters to achieve better real-world
+       performance. Plans include developing a web application and integrating an AI-driven surveillance system using
+       street and home-installed cameras to detect mosquito-breeding hotspots. The project aims to provide real-time alerts to health authorities, helping mitigate dengue outbreaks.
+--------------------------------------------------------------------------------
+
+Chunk 4:
+  ID: 43
+  Source: hassan_resume.pdf
+  Similarity Score: 0.0251
+  Content:
+sing computer vision and deep learning techniques. Trained, tested, and evaluated various deep learning models, including Vision Transformers (ViTs) and CNN
+       architectures, to improve classification accuracy. Collected and annotated extensive datasets of mosquito images, ensuring high-quality labeled data for model
+       training. Conducted literature reviews on insect and mosquito classification, exploring novel techniques to enhance
+       detection accuracy.
+--------------------------------------------------------------------------------
+
+Chunk 5:
+  ID: 41
+  Source: hassan_resume.pdf
+  Similarity Score: 0.0205
+  Content:
+ng Python and NLP,
+generating actionable insights. Designed and deployed a Field Tracking System backend using Django, with REST APIs consumed by a
+Next.js frontend; handled Docker containerization for production-ready deployment and ensured secure,
+scalable integration. Integrated AI-based web scraping and data processing tools for competitor analysis and trend forecasting.
+--------------------------------------------------------------------------------
+

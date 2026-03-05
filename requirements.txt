@@ -1,0 +1,25 @@
+Django==5.0.1
+djangorestframework==3.14.0
+psycopg2-binary==2.9.9
+pgvector==0.2.4
+python-decouple==3.8
+requests==2.31.0
+celery==5.3.4
+redis==5.0.1
+openai>=1.0.0
+sentence-transformers>=5.1.2
+beautifulsoup4==4.12.2
+scrapy==2.11.0
+pydantic==2.5.3
+django-cors-headers==4.3.1
+cryptography==41.0.7
+gunicorn==21.2.0
+python-dotenv==1.0.0
+tiktoken==0.5.2
+
+# Document parsing
+PyPDF2==3.0.1
+python-docx==1.1.0
+python-magic==0.4.27
+chardet==5.2.0
+

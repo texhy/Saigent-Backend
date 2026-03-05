@@ -1,0 +1,91 @@
+Query: Hello, I would like to order 3 bottles
+Session ID: e6b22e83-57b9-4ecb-821a-3af9da5f2a1f
+Timestamp: 2026-02-27T06:07:14.167481
+Number of chunks retrieved: 5
+================================================================================
+
+Chunk 1:
+  ID: 35
+  Source: hassan_resume.pdf
+  Similarity Score: 0.0123
+  Content:
+Muhammad Hassan
+Software Developer | Computer Vision | Machine Learning
++92 340 5437009 | m.hassan246810@gmail.com | Lahore, Pakistan
+Summary
+Aspiring AI Engineer with a strong foundation in machine learning, deep learning, and data science. Proficient in
+Python, TensorFlow, Pytorch, and NLP techniques, with hands-on experience in developing AI-driven solutions and
+software applications. Skilled in full-stack development, integrating AI models into web and mobile applications.
+--------------------------------------------------------------------------------
+
+Chunk 2:
+  ID: 45
+  Source: hassan_resume.pdf
+  Similarity Score: -0.0073
+  Content:
+th authorities, helping mitigate dengue outbreaks. Al Sadiq Islamic School
+Pre O LevelsBahria Town Schools and Colleges
+O/A Levels National University of Computer and Emerging Sciences
+Bachelors in Artificial Intelligence
+Python
+CSSC++
+HTMLC#
+DartFlutter
+Pytorch Js 
+DjangoOpenCV
+SQL
+APIs API Integration Artificial Intelligence AWS AWS Lambda Business Development App Development
+Automation Machine Learning Generative AI Tensorflow Natural Language Processing Database Development
+UI/UX Wordpress Neural NetworksIslamabad, Pakistan
+08/2022-08/2026
+Lahore, Pakistan
+08/2017-04/2022
+United Arab Emirates, Dubai
+08/2015-04/2017
+SkillsEducation
+Technical Languages
+Proficient
+ProficientProficient
+ProficientProficient
+AdvancedProficient
+ProficientAdvanced
+ProficientProficient
+AdvancedResearch Assistant
+Machine Learning Engineer at AIM Lab at FAST NUCESIslamabad, Pakistan
+05/2023-08/2023
+Research Assistant – Computer Vision & Deepfake Detection (Part-Time | FAST NUCES – AIM Lab)
+Conducted research at AIM Lab, FAST NUCES, focusing on deepfake detection using both traditional
+computer vision techniques and machine learning models.
+--------------------------------------------------------------------------------
+
+Chunk 3:
+  ID: 44
+  Source: hassan_resume.pdf
+  Similarity Score: -0.0087
+  Content:
+l techniques to enhance
+       detection accuracy. Experimented with model optimization techniques, fine-tuning hyperparameters to achieve better real-world
+       performance. Plans include developing a web application and integrating an AI-driven surveillance system using
+       street and home-installed cameras to detect mosquito-breeding hotspots. The project aims to provide real-time alerts to health authorities, helping mitigate dengue outbreaks.
+--------------------------------------------------------------------------------
+
+Chunk 4:
+  ID: 50
+  Source: hassan_resume.pdf
+  Similarity Score: -0.0114
+  Content:
+r reactive state management and UI responsiveness. Optimized model size and inference latency, improving performance for real-time use cases in resource-
+constrained environments.Personal Projects
+--------------------------------------------------------------------------------
+
+Chunk 5:
+  ID: 39
+  Source: hassan_resume.pdf
+  Similarity Score: -0.0116
+  Content:
+NN architectures and transfer learning techniques. Engaged in data collection, preprocessing, and augmentation to improve model accuracy and robustness in
+medical and marketing AI applications. Gained hands-on experience with model deployment, cloud-based AI solutions, and API integrations for
+scalable AI-driven healthcare and automation solutions. Led AI-driven automation initiatives to streamline operations using Make.com, custom Python scripts, and
+machine learning pipelines.
+--------------------------------------------------------------------------------
+

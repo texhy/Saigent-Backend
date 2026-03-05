@@ -1,0 +1,36 @@
+# Exclude test / experiment folders only
+test_air_llm/
+test_implementation/
+
+# Virtual environments
+venv/
+sai_venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+
+# Redis
+dump.rdb
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
