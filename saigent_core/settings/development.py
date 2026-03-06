@@ -26,14 +26,19 @@ ALLOWED_HOSTS = [
 CORS_ALLOW_ALL_ORIGINS = False  # Keep restrictive even in dev
 CORS_ALLOWED_ORIGINS = [
     'http://localhost:3000',
+    'http://localhost:3001',
     'http://127.0.0.1:3000',
+    'http://127.0.0.1:3001',
+    'http://192.168.100.232:3001',
 ]
 CORS_ALLOW_CREDENTIALS = True
 
-# CSRF trusted origins for frontend
 CSRF_TRUSTED_ORIGINS = [
     'http://localhost:3000',
+    'http://localhost:3001',
     'http://127.0.0.1:3000',
+    'http://127.0.0.1:3001',
+    'http://192.168.100.232:3001',
 ]
 
 # Session cookie settings for cross-origin (localhost:3000 -> localhost:8000)
@@ -63,7 +68,14 @@ AI_AUTO_SEND_ENABLED = False
 
 # Shopify Integration (use .env; base.py already loads via config())
 # Override only if needed:
-# SHOPIFY_API_KEY = config('SHOPIFY_API_KEY', default='')
-# SHOPIFY_API_SECRET = config('SHOPIFY_API_SECRET', default='')
-# APP_BASE_URL = config('APP_BASE_URL', default='...')
-# ENCRYPTION_KEY = config('ENCRYPTION_KEY', default=...)
+
+
+
+
+# SHOPIFY_API_KEY = ""  # set in .env
+# SHOPIFY_API_SECRET = ""  # set in .env
+# APP_BASE_URL = ""  # set in .env
+
+# Stable encryption key for token storage (survives restarts)
+# ENCRYPTION_KEY = ""  # set in .env
+
