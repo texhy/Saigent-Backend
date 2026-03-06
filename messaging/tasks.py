@@ -1,4 +1,5 @@
 from celery import shared_task
+from datetime import timedelta
 from django.db import models
 from django.utils import timezone
 from django.conf import settings
@@ -312,13 +313,10 @@ def process_instagram_message(event):
             logger.info(f"   Created at: {message.created_at}")
             logger.info("=" * 80)
             
-            # Only trigger AI draft generation for text messages, NOT for attachments
-            if message_text and not has_attachment:
+            if message_text or has_attachment:
                 logger.info(f"🤖 Queueing AI draft generation for message {message.id} in conversation {conversation.id}...")
                 generate_ai_draft.delay(conversation_id=conversation.id, message_id=message.id)
                 logger.info(f"✅ AI draft generation task queued successfully")
-            else:
-                logger.info(f"📎 Skipping AI draft for attachment message {message.id} (type={att_type})")
         else:
             logger.warning(f"⚠️ Message {message_id} already exists in database (DB ID: {message.id}), skipping duplicate")
         
@@ -490,13 +488,10 @@ def process_messenger_message(event):
             logger.info(f"   Created at: {message.created_at}")
             logger.info("=" * 80)
             
-            # Only trigger AI draft generation for text messages, NOT for attachments
-            if message_text and not has_attachment:
+            if message_text or has_attachment:
                 logger.info(f"🤖 Queueing AI draft generation for message {message.id} in conversation {conversation.id}...")
                 generate_ai_draft.delay(conversation_id=conversation.id, message_id=message.id)
                 logger.info(f"✅ AI draft generation task queued successfully")
-            else:
-                logger.info(f"📎 Skipping AI draft for attachment message {message.id} (type={att_type})")
         else:
             logger.warning(f"⚠️ Message {message_id} already exists in database (DB ID: {message.id}), skipping duplicate")
         
@@ -529,12 +524,83 @@ def generate_ai_draft(conversation_id, message_id):
         
         logger.info(f"🤖 Generating AI draft for message {message_id} in conversation {conversation_id}")
         logger.info(f"   Message: '{message.content[:100]}...'")
+        logger.info(f"   Has attachment: {message.has_attachment}, Type: {message.attachment_type}")
         
-        # Generate draft using ResponseGenerator
         from ai_engine.agents.response_generator import ResponseGenerator
         generator = ResponseGenerator()
         
-        draft = generator.generate_draft(message, conversation)
+        is_image = message.has_attachment and message.attachment_type in ('image', 'sticker')
+        is_image_only = is_image and (not message.content or message.content.startswith('['))
+        
+        if is_image_only:
+            # Facebook often sends text + image as two separate messages.
+            # Check if a recent text-only message from the same sender exists
+            # (within 60 seconds) and merge them into a single draft.
+            recent_cutoff = message.created_at - timedelta(seconds=60)
+            recent_text_msg = Message.objects.filter(
+                conversation_id=conversation_id,
+                sender_id=message.sender_id,
+                direction='inbound',
+                has_attachment=False,
+                created_at__gte=recent_cutoff,
+                created_at__lt=message.created_at,
+            ).exclude(
+                content=''
+            ).order_by('-created_at').first()
+            
+            if recent_text_msg:
+                logger.info(f"🔗 Found recent text message {recent_text_msg.id} "
+                            f"('{recent_text_msg.content[:60]}...') to merge with image")
+                
+                # Delete any pending draft created for that text message
+                deleted_count, _ = AIResponseDraft.objects.filter(
+                    inbound_message=recent_text_msg,
+                    status='pending',
+                ).delete()
+                if deleted_count:
+                    logger.info(f"🗑️ Deleted {deleted_count} pending text-only draft(s) — "
+                                f"will create combined text+image draft instead")
+                
+                # Temporarily set the image message's content to the text so
+                # generate_draft_with_image sees has_text=True
+                message.content = recent_text_msg.content
+                draft = generator.generate_draft_with_image(message, conversation)
+            else:
+                logger.info(f"🖼️ Standalone image message — using vision + RAG pipeline")
+                draft = generator.generate_draft_with_image(message, conversation)
+        elif is_image:
+            logger.info(f"🖼️ Image+text message — using vision + RAG pipeline")
+            draft = generator.generate_draft_with_image(message, conversation)
+        else:
+            # Text-only message: check if a recent image-only message from same sender
+            # already produced a pending draft (reverse timing — image arrived first).
+            recent_cutoff = message.created_at - timedelta(seconds=60)
+            recent_image_msg = Message.objects.filter(
+                conversation_id=conversation_id,
+                sender_id=message.sender_id,
+                direction='inbound',
+                has_attachment=True,
+                attachment_type__in=('image', 'sticker'),
+                created_at__gte=recent_cutoff,
+                created_at__lt=message.created_at,
+            ).order_by('-created_at').first()
+            
+            if recent_image_msg:
+                logger.info(f"🔗 Found recent image message {recent_image_msg.id} to merge with this text")
+                
+                deleted_count, _ = AIResponseDraft.objects.filter(
+                    inbound_message=recent_image_msg,
+                    status='pending',
+                ).delete()
+                if deleted_count:
+                    logger.info(f"🗑️ Deleted {deleted_count} pending image-only draft(s) — "
+                                f"will create combined text+image draft instead")
+                
+                # Use the image message but inject our text content
+                recent_image_msg.content = message.content
+                draft = generator.generate_draft_with_image(recent_image_msg, conversation)
+            else:
+                draft = generator.generate_draft(message, conversation)
         
         # Log detailed metrics
         logger.info(f"✅ AI draft {draft.id} created successfully!")

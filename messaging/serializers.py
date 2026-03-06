@@ -49,10 +49,14 @@ class ConversationSerializer(serializers.ModelSerializer):
 
 
 class MessageSerializer(serializers.ModelSerializer):
-    """Serializer for Message model"""
+    """Serializer for Message model.
     
+    attachment_url is returned as an absolute URL so the frontend can display
+    images (e.g. https://your-api/media/attachments/2026/03/05/xxx.jpg).
+    """
+
     message_type = serializers.SerializerMethodField()
-    
+
     class Meta:
         model = Message
         fields = [
@@ -75,7 +79,16 @@ class MessageSerializer(serializers.ModelSerializer):
             'message_type',
         ]
         read_only_fields = ['id', 'created_at']
-    
+
+    def to_representation(self, instance):
+        data = super().to_representation(instance)
+        url = data.get('attachment_url')
+        if url and not url.startswith('http'):
+            request = self.context.get('request')
+            if request:
+                data['attachment_url'] = request.build_absolute_uri(url)
+        return data
+
     def get_message_type(self, obj):
         """Return message type for frontend styling.
         
@@ -236,13 +249,22 @@ class AIResponseDraftListSerializer(serializers.ModelSerializer):
         read_only_fields = ['id', 'created_at']
     
     def get_inbound_message_preview(self, obj):
-        """Get preview of the inbound message"""
+        """Get preview of the inbound message (includes attachment so admin can see images)."""
         msg = obj.inbound_message
+        content = msg.content[:200] + '...' if len(msg.content) > 200 else msg.content
+        attachment_url = msg.attachment_url
+        if attachment_url and not attachment_url.startswith('http'):
+            request = self.context.get('request')
+            if request:
+                attachment_url = request.build_absolute_uri(attachment_url)
         return {
             'id': msg.id,
-            'content': msg.content[:200] + '...' if len(msg.content) > 200 else msg.content,
+            'content': content,
             'sender_name': msg.sender_name,
             'created_at': msg.created_at.isoformat(),
+            'has_attachment': msg.has_attachment,
+            'attachment_type': msg.attachment_type,
+            'attachment_url': attachment_url,
         }
     
     def get_conversation_preview(self, obj):

@@ -206,6 +206,7 @@ FRONTEND_URL = config('FRONTEND_URL', default='http://localhost:3000')
 DASHSCOPE_API_KEY = config('DASHSCOPE_API_KEY', default='sk-a96915119a8b434e974c3d400b204269')
 DASHSCOPE_BASE_URL = config('DASHSCOPE_BASE_URL', default='https://dashscope-intl.aliyuncs.com/compatible-mode/v1')
 QWEN_MODEL = config('QWEN_MODEL', default='qwen-plus')
+QWEN_VL_MODEL = config('QWEN_VL_MODEL', default='qwen-vl-max')
 
 # Embeddings Settings (Free)
 EMBEDDING_MODEL = config('EMBEDDING_MODEL', default='all-MiniLM-L6-v2')  # 384 dimensions, fast & free
