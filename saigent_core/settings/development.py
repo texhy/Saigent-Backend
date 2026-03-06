@@ -61,9 +61,4 @@ WEBHOOK_VERIFY_TOKEN = 'my_secret_verify_token_12345'
 
 AI_AUTO_SEND_ENABLED = False
 
-# Shopify Integration (use .env; base.py already loads via config())
-# Override only if needed:
-# SHOPIFY_API_KEY = config('SHOPIFY_API_KEY', default='')
-# SHOPIFY_API_SECRET = config('SHOPIFY_API_SECRET', default='')
-# APP_BASE_URL = config('APP_BASE_URL', default='...')
-# ENCRYPTION_KEY = config('ENCRYPTION_KEY', default=...)
+# Shopify / encryption: use .env (see base.py). Do not commit secrets here.

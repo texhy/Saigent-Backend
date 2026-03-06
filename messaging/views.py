@@ -153,7 +153,7 @@ def get_messages(request, conversation_id):
     # Reverse to get chronological order (oldest to newest) for chat display
     messages_list.reverse()
     
-    serializer = MessageSerializer(messages_list, many=True)
+    serializer = MessageSerializer(messages_list, many=True, context={'request': request})
     
     # Mark messages as read only on full load (not polling)
     if not since and conversation.unread_count > 0:
@@ -239,7 +239,7 @@ def send_message(request, conversation_id):
         
         logger.info(f"Message sent successfully in conversation {conversation_id}")
         return Response({
-            "message": MessageSerializer(message).data,
+            "message": MessageSerializer(message, context={'request': request}).data,
             "status": "sent"
         })
         
@@ -438,7 +438,7 @@ def get_pending_drafts(request):
     drafts = drafts.order_by('-created_at')[:limit]
     
     # Use lightweight serializer for list view
-    serializer = AIResponseDraftListSerializer(drafts, many=True)
+    serializer = AIResponseDraftListSerializer(drafts, many=True, context={'request': request})
     
     # Get total pending count
     total_pending = AIResponseDraft.objects.filter(
@@ -482,7 +482,7 @@ def get_draft(request, draft_id):
         conversation__account__session_id=session_id
     )
     
-    serializer = AIResponseDraftSerializer(draft)
+    serializer = AIResponseDraftSerializer(draft, context={'request': request})
     
     return Response({
         "draft": serializer.data
@@ -592,8 +592,8 @@ def approve_draft(request, draft_id):
         
         return Response({
             "status": "sent",
-            "message": MessageSerializer(sent_message).data,
-            "draft": AIResponseDraftListSerializer(draft).data
+            "message": MessageSerializer(sent_message, context={'request': request}).data,
+            "draft": AIResponseDraftListSerializer(draft, context={'request': request}).data
         })
         
     except Exception as e:
@@ -655,7 +655,7 @@ def reject_draft(request, draft_id):
     
     return Response({
         "status": "rejected",
-        "draft": AIResponseDraftListSerializer(draft).data
+        "draft": AIResponseDraftListSerializer(draft, context={'request': request}).data
     })
 
 

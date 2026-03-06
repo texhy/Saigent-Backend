@@ -55,6 +55,34 @@ Possible intents:
 
 Return only the intent name (e.g., "pricing_inquiry"), nothing else."""
 
+IMAGE_ANALYSIS_PROMPT = """You are an AI assistant helping a customer service agent. A customer has sent an image.
+
+1. First, write a brief description of what the image shows (1-2 sentences).
+2. Then generate 2-4 search queries that can be used to retrieve relevant information from a product/service knowledge base.
+
+Format your response EXACTLY like this (keep the DESCRIPTION: and QUERIES: labels):
+DESCRIPTION: <what the image shows>
+QUERIES:
+<query 1>
+<query 2>
+<query 3>"""
+
+
+IMAGE_TEXT_ANALYSIS_PROMPT = """You are an AI assistant helping a customer service agent. A customer has sent an image along with a text message.
+
+Customer's text message: {text}
+
+1. First, write a brief description of what the image shows and how it relates to the text (1-2 sentences).
+2. Then generate 2-4 search queries that can be used to retrieve relevant information from a product/service knowledge base. Combine insights from both the image and the text.
+
+Format your response EXACTLY like this (keep the DESCRIPTION: and QUERIES: labels):
+DESCRIPTION: <what the image shows in context of the text>
+QUERIES:
+<query 1>
+<query 2>
+<query 3>"""
+
+
 CONFIDENCE_PROMPT = """Rate how confident you are that your response accurately answers the customer's question based on the provided context.
 
 Customer Question: {query}
