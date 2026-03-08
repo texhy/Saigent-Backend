@@ -10,6 +10,7 @@ from .views import api_root
 urlpatterns = [
     path('', api_root, name='api-root'),
     path('admin/', admin.site.urls),
+    path('onboarding/', include('onboarding.urls')),
     path('connectors/', include('connectors.urls')),
     path('messaging/', include('messaging.urls')),
     path('knowledge/', include('knowledge.urls')),

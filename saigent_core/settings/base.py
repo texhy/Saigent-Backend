@@ -34,6 +34,7 @@ INSTALLED_APPS = [
     'corsheaders',
     
     # Local apps
+    'onboarding',
     'connectors',
     'messaging',
     'knowledge',
@@ -272,6 +273,11 @@ LOGGING = {
             'propagate': False,
         },
         'ai_engine': {
+            'handlers': ['console', 'file'],
+            'level': 'DEBUG',
+            'propagate': False,
+        },
+        'onboarding': {
             'handlers': ['console', 'file'],
             'level': 'DEBUG',
             'propagate': False,
