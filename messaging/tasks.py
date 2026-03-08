@@ -97,6 +97,8 @@ def _ext_from_content_type(content_type):
         'video/mp4': '.mp4',
         'audio/mpeg': '.mp3',
         'audio/ogg': '.ogg',
+        'audio/mp4': '.m4a',
+        'audio/aac': '.aac',
         'application/pdf': '.pdf',
     }
     base_type = content_type.split(';')[0].strip().lower()
@@ -270,14 +272,23 @@ def process_instagram_message(event):
         
         # Download attachment locally if present
         local_attachment_url = att_url
+        local_path = None
         if has_attachment and att_url:
             local_path = _download_attachment(att_url, att_type, message_id)
             if local_path:
                 local_attachment_url = f"{settings.MEDIA_URL}{local_path}"
         
-        # Build content: use text if available, otherwise describe the attachment
+        # Transcribe audio attachments to text
         content = message_text or ''
-        if not content and has_attachment:
+        if att_type == 'audio' and local_path and not content:
+            from stt.services.transcriber import transcribe_audio
+            transcribed = transcribe_audio(local_path)
+            if transcribed:
+                content = transcribed
+                logger.info(f"🎙️ Audio transcribed: '{content[:120]}...'")
+            else:
+                content = '[audio]'
+        elif not content and has_attachment:
             content = f"[{att_type}]" if att_type else '[attachment]'
         
         # Create message record
@@ -445,14 +456,23 @@ def process_messenger_message(event):
         
         # Download attachment locally if present
         local_attachment_url = att_url
+        local_path = None
         if has_attachment and att_url:
             local_path = _download_attachment(att_url, att_type, message_id)
             if local_path:
                 local_attachment_url = f"{settings.MEDIA_URL}{local_path}"
         
-        # Build content: use text if available, otherwise describe the attachment
+        # Transcribe audio attachments to text
         content = message_text or ''
-        if not content and has_attachment:
+        if att_type == 'audio' and local_path and not content:
+            from stt.services.transcriber import transcribe_audio
+            transcribed = transcribe_audio(local_path)
+            if transcribed:
+                content = transcribed
+                logger.info(f"🎙️ Audio transcribed: '{content[:120]}...'")
+            else:
+                content = '[audio]'
+        elif not content and has_attachment:
             content = f"[{att_type}]" if att_type else '[attachment]'
         
         # Create message record
@@ -571,6 +591,11 @@ def generate_ai_draft(conversation_id, message_id):
         elif is_image:
             logger.info(f"🖼️ Image+text message — using vision + RAG pipeline")
             draft = generator.generate_draft_with_image(message, conversation)
+        elif message.has_attachment and message.attachment_type == 'audio':
+            # Audio was already transcribed to text in process_*_message.
+            # Route through the normal text RAG pipeline.
+            logger.info(f"🎙️ Audio message (transcribed) — using text RAG pipeline")
+            draft = generator.generate_draft(message, conversation)
         else:
             # Text-only message: check if a recent image-only message from same sender
             # already produced a pending draft (reverse timing — image arrived first).
