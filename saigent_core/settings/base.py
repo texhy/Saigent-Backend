@@ -40,6 +40,7 @@ INSTALLED_APPS = [
     'knowledge',
     'ai_engine',
     'shopify_integration',
+    'stt',
 ]
 
 MIDDLEWARE = [
@@ -210,6 +211,10 @@ QWEN_VL_MODEL = config('QWEN_VL_MODEL', default='qwen-vl-max')
 
 # Embeddings Settings (Free)
 EMBEDDING_MODEL = config('EMBEDDING_MODEL', default='all-MiniLM-L6-v2')  # 384 dimensions, fast & free
+
+# Speech-to-Text (faster-whisper)
+STT_MODEL = config('STT_MODEL', default='small')
+STT_DEVICE = config('STT_DEVICE', default='cpu')
 
 
 # Shopify Integration Settings

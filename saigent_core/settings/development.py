@@ -15,7 +15,9 @@ ALLOWED_HOSTS = [
     '36c9aa2ddbe0.ngrok-free.app',  # Current ngrok URL
     '9c71-182-184-167-237.ngrok-free.app',
     '0dfc-39-43-135-228.ngrok-free.app',
-    'cohesive-noninterceptive-anahi.ngrok-free.dev'
+    'cohesive-noninterceptive-anahi.ngrok-free.dev',
+    '6c0c-39-43-135-228.ngrok-free.app'
+    
 ]
 
 # Add development-specific apps
@@ -31,7 +33,8 @@ CORS_ALLOWED_ORIGINS = [
     'http://127.0.0.1:3000',
     'http://127.0.0.1:3001',
     'http://192.168.100.232:3001',
-    'https://cohesive-noninterceptive-anahi.ngrok-free.dev'
+    'https://cohesive-noninterceptive-anahi.ngrok-free.dev',
+    'https://6c0c-39-43-135-228.ngrok-free.app'
 ]
 CORS_ALLOW_CREDENTIALS = True
 
@@ -41,11 +44,11 @@ CSRF_TRUSTED_ORIGINS = [
     'http://127.0.0.1:3000',
     'http://127.0.0.1:3001',
     'http://192.168.100.232:3001',
-    'https://cohesive-noninterceptive-anahi.ngrok-free.dev'
+    'https://cohesive-noninterceptive-anahi.ngrok-free.dev',
+    'https://6c0c-39-43-135-228.ngrok-free.app'
 ]
 
 # Redirect OAuth callbacks (Messenger, Instagram, Shopify) to frontend
-FRONTEND_URL = 'http://192.168.100.232:3001'
 
 # Cross-site cookie settings: frontend (192.168.x) and backend (localhost) are
 # different sites, so SameSite=None is required. This needs Secure=True, which

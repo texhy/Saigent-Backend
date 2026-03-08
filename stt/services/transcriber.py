@@ -1,5 +1,6 @@
 import logging
 import os
+import shutil
 import subprocess
 import tempfile
 
@@ -8,6 +9,11 @@ from django.conf import settings
 logger = logging.getLogger(__name__)
 
 _model = None
+
+
+def _ffmpeg_available() -> bool:
+    """Return True if ffmpeg is on PATH (required for reliable audio/video conversion)."""
+    return bool(shutil.which("ffmpeg"))
 
 
 def _get_model():
@@ -30,6 +36,12 @@ def _convert_to_wav(input_path: str) -> str | None:
     Returns the path to the temporary WAV file, or None on failure.
     The caller is responsible for deleting the temp file.
     """
+    if not _ffmpeg_available():
+        logger.error(
+            "❌ ffmpeg not found in PATH. Install it for reliable audio transcription "
+            "(e.g. Ubuntu/Debian: sudo apt install ffmpeg)"
+        )
+        return None
     try:
         fd, wav_path = tempfile.mkstemp(suffix='.wav')
         os.close(fd)
@@ -47,9 +59,13 @@ def _convert_to_wav(input_path: str) -> str | None:
         )
         if result.returncode != 0:
             logger.error(f"❌ ffmpeg conversion failed: {result.stderr.decode()[:500]}")
-            os.unlink(wav_path)
+            if os.path.exists(wav_path):
+                os.unlink(wav_path)
             return None
         return wav_path
+    except FileNotFoundError:
+        logger.error("❌ ffmpeg not found. Install it (e.g. sudo apt install ffmpeg).")
+        return None
     except Exception as e:
         logger.error(f"❌ Audio conversion error: {e}")
         return None
